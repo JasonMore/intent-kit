@@ -13,6 +13,9 @@ Enable a verifier to evaluate an implementation within an environment accessible
 - Successful preparation does not constitute successful verification.
 - Additional preparation is necessary only when the verifier cannot otherwise perform the required verification.
 
+- Select the simplest environment that satisfies the intended verification scope.
+- Partial or alternative environments are valid when their supported behavior and limitations are identifiable.
+
 ## Relationships
 
 - Implementation: supplies the subject and revision to evaluate.
@@ -22,6 +25,8 @@ Enable a verifier to evaluate an implementation within an environment accessible
 ## Contract
 
 If a required verification environment is unavailable, report the affected verification as blocked. Do not report it as passed or failed solely because preparation is incomplete. Independent verification results remain valid within their own scope.
+
+Successful preparation or verification of an alternative environment must not implicitly resolve a failed, blocked or outstanding verification requirement. Record scopes and results independently. Preserve outstanding requirements until satisfied or explicitly changed by an authorized decision.
 
 ## Implementation
 
@@ -36,6 +41,8 @@ No particular hosting provider, deployment mechanism, storage format or executab
 Confirm that the prepared environment represents the applicable revision and supports the required verification activities. Establish that the intended verifier can access it; distinguish agent access checks from confirmed human access.
 
 Record preparation results separately from the actual verification result.
+
+Reevaluate the environment when verification requirements change. Distinguish failed access checks from blocked verification activities that depend on access.
 
 ## Origin and evidence
 
