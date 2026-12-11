@@ -12,9 +12,14 @@ Recognize and preserve acceptance of a change without requiring redundant action
 - Acceptance, verification results and authorization are distinct. Acceptance does not establish that all possible checks passed or override other required checks or approvals.
 - An agent-initiated merge is not inherently evidence of human acceptance. Agent self-approval requires a separate applicable authorization policy.
 
+- Acceptance can apply to a subset of a change; independent acceptance results can coexist for different subjects and scopes.
+- Acceptance of one subject does not imply acceptance of related subjects or the complete change.
+
 ## Contract
 
 Associate acceptance with the subject, scope, applicable revision, actor or actor attribution, and evidence to the extent available. Do not infer human acceptance from a merge event alone when the actor or applicable policy is uncertain. Record uncertainty instead of inventing attribution.
+
+Evaluate whether earlier acceptance remains applicable after a revision changes. Preserve original evidence and its revision. Record the rationale for continued applicability separately. If applicability is uncertain, report the affected acceptance as pending or uncertain. Do not transfer revision-specific execution authorization.
 
 ## Current Intent Kit policy
 
