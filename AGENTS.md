@@ -31,6 +31,10 @@ For a change, discover relevant understanding, refine intent as needed, implemen
 - Keep README concise and put detailed rationale in documentation. Avoid speculative scaffolding.
 - Use Intent Kit to describe and validate its own development as capabilities emerge.
 
+## Verification preparation
+
+When a required verifier cannot otherwise evaluate an implementation, follow [Prepare for Verification](capabilities/prepare-verification.md). Make the applicable revision accessible in a suitable environment, record preparation separately from verification, and report any blocked verification without invalidating independent results.
+
 ## Change review
 
 For substantive changes, summarize the intent, affected capabilities, decisions added or changed, verification performed, evidence and remaining uncertainty. Check whether the system description needs synchronization. Human acceptance of a specific change is valid evidence; do not assume acceptance before it occurs.
