@@ -75,10 +75,11 @@ The objective is to make system understanding a durable engineering artifact. Co
 
 ## Development
 
-Intent Kit is in the conceptual design phase. Markdown and YAML are sufficient to begin. No custom language, compiler, runtime, or verification platform is required.
+Intent Kit is in an early experimental phase. Markdown and YAML are sufficient to begin. No custom language, compiler, runtime, or verification platform is required.
 
 - [Manifesto](docs/manifesto.md): principles and rationale.
 - [Experiments](docs/experiments.md): reference systems and validation objectives.
 - [Agent instructions](AGENTS.md): how to contribute.
+- [Room reservations](examples/room-reservations/AGENTS.md): run the first reference application.
 
 This repository is the first system described using Intent Kit. Its capabilities will evolve as the experiments demonstrate a need for them.

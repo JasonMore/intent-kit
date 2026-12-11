@@ -49,4 +49,4 @@ Record initial intent, architecture, change, verification method, evidence, obse
 4. Introduce an unmodeled change and concurrent intent changes.
 5. Compare additional architectures and introduce tooling only where the experiments justify it.
 
-Status: proposed. No reference application or experiment has been implemented or executed yet.
+Status: the first room-browsing slice is implemented as a [reference application](../examples/room-reservations/AGENTS.md); see its [experiment record](room-browsing-experiment.md). Independent agent and human review remain pending.
