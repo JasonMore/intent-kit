@@ -6,6 +6,18 @@ Develop a progressively formalized, implementation-independent representation of
 
 Read [README.md](README.md), [the manifesto](docs/manifesto.md), and [the experiments](docs/experiments.md) before proposing significant changes.
 
+## Agent protocol and system discovery
+
+[Bootstrap decisions and first development task](docs/bootstrap.md) establish the current operational direction. [Genesis](docs/genesis.md) records the historical rationale and initial human verification.
+
+Use AGENTS.md as an entry point to system understanding. It can contain understanding directly and reference other artifacts. Follow relevant references and local agent instructions; identify their scope. Support centralized, colocated, federated and mixed storage, including references across repository boundaries. Markdown and YAML are both valid; no fixed format or directory layout is required.
+
+Discover implicit capabilities from existing artifacts as well as explicit declarations. Distinguish established intent from observed or inferred behavior. Make implicit knowledge explicit when useful. Report missing, ambiguous or inaccessible references rather than inventing their contents.
+
+Develop the framework and the reference application together in this repository. Keep their system boundaries identifiable. Use practical application work to identify framework needs and avoid speculative tooling.
+
+For a change, discover relevant understanding, refine intent as needed, implement, verify and reconcile affected understanding. These activities can repeat and overlap. Report potential drift and uncertainty rather than assuming that intent or implementation is authoritative when they disagree.
+
 ## Working rules
 
 - Start with the simplest useful change. Markdown and YAML are sufficient initially. Do not introduce a schema, runtime, compiler or dependency without a demonstrated need.
@@ -22,6 +34,8 @@ Read [README.md](README.md), [the manifesto](docs/manifesto.md), and [the experi
 ## Change review
 
 For substantive changes, summarize the intent, affected capabilities, decisions added or changed, verification performed, evidence and remaining uncertainty. Check whether the system description needs synchronization. Human acceptance of a specific change is valid evidence; do not assume acceptance before it occurs.
+
+Use a PR for substantive development work. PR reviews, verbal acceptance and chat messages can supply human verification evidence. Record the subject, revision, scope, result and provenance to the extent available. Distinguish verification from authorization. Agent self-approval is a future capability, not a current permission to merge or bypass review.
 
 ## Current limitations
 
