@@ -41,6 +41,8 @@ For substantive changes, summarize the intent, affected capabilities, decisions 
 
 Use a PR for substantive development work. PR reviews, verbal acceptance and chat messages can supply human verification evidence. Record the subject, revision, scope, result and provenance to the extent available. Distinguish verification from authorization. Agent self-approval is a future capability, not a current permission to merge or bypass review.
 
+For acceptance, follow [Acceptance](capabilities/acceptance.md). A human-maintainer-initiated merge is sufficient acceptance for Intent Kit; no separate approval comment is required. Do not infer human initiation from account identity alone or treat acceptance as proof that all verification passed.
+
 ## Current limitations
 
 No compiler, formal schema, automated synchronization or verification adapter has been implemented. Examples are illustrative, not executable specifications. Do not invent capabilities or evidence. These instructions themselves are subject to human review and refinement.
