@@ -31,11 +31,19 @@ For a change, discover relevant understanding, refine intent as needed, implemen
 - Keep README concise and put detailed rationale in documentation. Avoid speculative scaffolding.
 - Use Intent Kit to describe and validate its own development as capabilities emerge.
 
+## Verification preparation
+
+When a required verifier cannot otherwise evaluate an implementation, follow [Prepare for Verification](capabilities/prepare-verification.md). Make the applicable revision accessible in a suitable environment, record preparation separately from verification, and report any blocked verification without invalidating independent results.
+
 ## Change review
 
 For substantive changes, summarize the intent, affected capabilities, decisions added or changed, verification performed, evidence and remaining uncertainty. Check whether the system description needs synchronization. Human acceptance of a specific change is valid evidence; do not assume acceptance before it occurs.
 
 Use a PR for substantive development work. PR reviews, verbal acceptance and chat messages can supply human verification evidence. Record the subject, revision, scope, result and provenance to the extent available. Distinguish verification from authorization. Agent self-approval is a future capability, not a current permission to merge or bypass review.
+
+For acceptance, follow [Acceptance](capabilities/acceptance.md). A human-maintainer-initiated merge is sufficient acceptance for Intent Kit; no separate approval comment is required. Do not infer human initiation from account identity alone or treat acceptance as proof that all verification passed.
+
+For delegated engineering actions, follow [Authorization and Delegation](capabilities/authorization-delegation.md). A human may explicitly accept a PR and authorize an agent to merge the applicable revision. Record that authorization in the PR before execution, respect applicable checks and permissions, and record the actual result afterward. Distinguish the human decision from agent execution; do not infer merge authorization from acceptance alone.
 
 ## Current limitations
 
