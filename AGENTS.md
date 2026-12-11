@@ -43,6 +43,8 @@ Use a PR for substantive development work. PR reviews, verbal acceptance and cha
 
 For acceptance, follow [Acceptance](capabilities/acceptance.md). A human-maintainer-initiated merge is sufficient acceptance for Intent Kit; no separate approval comment is required. Do not infer human initiation from account identity alone or treat acceptance as proof that all verification passed.
 
+For delegated engineering actions, follow [Authorization and Delegation](capabilities/authorization-delegation.md). A human may explicitly accept a PR and authorize an agent to merge the applicable revision. Record that authorization in the PR before execution, respect applicable checks and permissions, and record the actual result afterward. Distinguish the human decision from agent execution; do not infer merge authorization from acceptance alone.
+
 ## Current limitations
 
 No compiler, formal schema, automated synchronization or verification adapter has been implemented. Examples are illustrative, not executable specifications. Do not invent capabilities or evidence. These instructions themselves are subject to human review and refinement.
