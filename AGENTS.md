@@ -16,7 +16,7 @@ Discover implicit capabilities from existing artifacts as well as explicit decla
 
 Develop the framework and the reference application together in this repository. Keep their system boundaries identifiable. Use practical application work to identify framework needs and avoid speculative tooling.
 
-For a change, discover relevant understanding, refine intent as needed, implement, prepare for verification where necessary, verify and reconcile affected understanding. See [preparing an implementation for verification](docs/prepare-for-verification.md). These activities can repeat and overlap. Report potential drift and uncertainty rather than assuming that intent or implementation is authoritative when they disagree.
+For a change, discover relevant understanding, refine intent as needed, implement, verify and reconcile affected understanding. These activities can repeat and overlap. Report potential drift and uncertainty rather than assuming that intent or implementation is authoritative when they disagree.
 
 ## Working rules
 

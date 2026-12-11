@@ -79,7 +79,6 @@ Intent Kit is in an early experimental phase. Markdown and YAML are sufficient t
 
 - [Manifesto](docs/manifesto.md): principles and rationale.
 - [Experiments](docs/experiments.md): reference systems and validation objectives.
-- [Preparing for verification](docs/prepare-for-verification.md): make an implementation accessible to its verifier.
 - [Agent instructions](AGENTS.md): how to contribute.
 - [Room reservations](examples/room-reservations/AGENTS.md): run the first reference application.
 
