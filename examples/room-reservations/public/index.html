@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Room reservations</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="top"><div class="wrap brand"> <span class="brand-mark" aria-hidden="true">✳</span> INTENT KIT <span class="brand-divider">/</span> <span class="brand-sub">ROOMS</span></div></header>
+  <main class="wrap">
+    <div class="eyebrow"><span class="dot"></span> THE WORKSPACE DIRECTORY</div>
+    <div class="intro"><div><h1>Find your space<span>.</span></h1><p>A little room to do big things. Explore the spaces and find a time that works for you.</p></div><div class="intro-note">A REFERENCE APPLICATION<br><strong>Room reservations / 01</strong></div></div>
+    <section class="schedule" aria-labelledby="schedule-title">
+      <div class="schedule-head"><div><div class="section-label">THE SCHEDULE</div><h2 id="schedule-title">Rooms &amp; availability</h2><p>Browse the day’s schedule at a glance.</p></div><div class="date-control"><label for="date">VIEWING DATE</label><input id="date" type="date"></div></div>
+      <div class="notice"><span aria-hidden="true">✳</span><p><strong>Example schedules.</strong> Availability is illustrative, repeats every day, and isn’t connected to real bookings.</p></div>
+      <div class="legend"><span><i class="available"></i> Available</span><span><i class="busy"></i> Occupied</span><span>Hours shown: 9:00 AM–5:00 PM</span></div>
+      <div id="rooms" class="rooms" aria-live="polite"></div>
+    </section>
+    <footer><span>INTENT KIT <span class="brand-divider">/</span> A REFERENCE APPLICATION</span><span>MADE FOR BETTER WORK, TOGETHER.</span></footer>
+  </main>
+</body>
+</html>

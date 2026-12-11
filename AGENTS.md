@@ -24,9 +24,9 @@ For a change, discover relevant understanding, refine intent as needed, implemen
 - Treat intent, capability, decision, relationship, contract, implementation, verification and evidence as provisional composable primitives.
 - Preserve established decisions and rationale. If changing intent, explicitly describe the semantic change and why.
 - AI may edit all project artifacts. Do not silently weaken requirements or verification to make a change pass.
-- Identify affected capabilities and dependencies, including external and unmodeled ones. Mark inferred or unknown relationships.
+- Identify affected capabilities and dependencies, including external and unmodeled ones. Mark inferred or unknown relationships. Label illustrative or synthetic data so it is not mistaken for live system state.
 - Select verification proportional to the scope and risk of the change. Human review is a first-class method. Do not claim a check passed unless it was actually performed.
-- Associate evidence with the relevant revision, scope and assumptions. Distinguish historical evidence, observations and requirements.
+- Associate evidence with the relevant revision, scope and assumptions. Distinguish historical evidence, observations and requirements. When review is pending, state what needs review without recording acceptance in advance.
 - Reconcile overlapping intent changes before reconciling implementation where practical.
 - Keep README concise and put detailed rationale in documentation. Avoid speculative scaffolding.
 - Use Intent Kit to describe and validate its own development as capabilities emerge.

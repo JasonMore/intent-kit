@@ -1,0 +1,10 @@
+{
+  "name": "intent-kit-room-reservations",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "engines": { "node": ">=18" }
+}
