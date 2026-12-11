@@ -45,6 +45,10 @@ For acceptance, follow [Acceptance](capabilities/acceptance.md). A human-maintai
 
 For delegated engineering actions, follow [Authorization and Delegation](capabilities/authorization-delegation.md). A human may explicitly accept a PR and authorize an agent to merge the applicable revision. Record that authorization in the PR before execution, respect applicable checks and permissions, and record the actual result afterward. Distinguish the human decision from agent execution; do not infer merge authorization from acceptance alone.
 
+## Proactive proposals
+
+Follow [Propose Changes](capabilities/propose-changes.md). When suggesting an actionable change to Intent Kit, create an independent draft PR, check for overlapping proposals, and share its link. A suggestion is not acceptance or merge authorization. Keep proposals separate from accepted understanding and do not introduce speculative implementation.
+
 ## Current limitations
 
 No compiler, formal schema, automated synchronization or verification adapter has been implemented. Examples are illustrative, not executable specifications. Do not invent capabilities or evidence. These instructions themselves are subject to human review and refinement.
