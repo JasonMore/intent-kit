@@ -23,6 +23,7 @@ For a change, discover relevant understanding, refine intent as needed, implemen
 - Start with the simplest useful change. Markdown and YAML are sufficient initially. Do not introduce a schema, runtime, compiler or dependency without a demonstrated need.
 - Treat intent, capability, decision, relationship, contract, implementation, verification and evidence as provisional composable primitives.
 - Preserve established decisions and rationale. If changing intent, explicitly describe the semantic change and why.
+- For consequential decisions, preserve the selected approach, rationale, material alternatives actually considered, relevant tradeoffs, assumptions, and conditions that could justify revisiting the decision. Record unresolved questions and attribution where useful. Do not invent historical alternatives or require exhaustive analysis for routine choices. Keep decision understanding discoverable through the applicable entry point; use existing artifacts or references rather than mandating a separate decision record.
 - AI may edit all project artifacts. Do not silently weaken requirements or verification to make a change pass.
 - Identify affected capabilities and dependencies, including external and unmodeled ones. Mark inferred or unknown relationships. Label illustrative or synthetic data so it is not mistaken for live system state.
 - Select verification proportional to the scope and risk of the change. Human review is a first-class method. Do not claim a check passed unless it was actually performed.
