@@ -20,6 +20,8 @@ For a change, discover relevant understanding, refine intent as needed, implemen
 
 ## Working rules
 
+- Keep writing terse, precise and information-dense. Apply this to system understanding, PR descriptions and agent communication. State each fact once; reference existing understanding instead of repeating it. Prefer short sentences, direct language and compact decision records. Omit filler, redundant summaries and routine implementation narration. Retain consequential rationale, tradeoffs, assumptions, uncertainty and verification evidence; add detail when needed for correctness or review.
+
 - Start with the simplest useful change. Markdown and YAML are sufficient initially. Do not introduce a schema, runtime, compiler or dependency without a demonstrated need.
 - Treat intent, capability, decision, relationship, contract, implementation, verification and evidence as provisional composable primitives.
 - Preserve established decisions and rationale. If changing intent, explicitly describe the semantic change and why.
