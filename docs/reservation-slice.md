@@ -1,0 +1,19 @@
+# Reservation slice
+
+## Change and decisions
+
+The human requested the proposed reservation slice and explicitly chose reservation-backed availability in place of illustrative occupied periods, preserving browsing where practical. This changes the meaning of the earlier static schedule. The application entry point records the selected interval, local-time, validation, identity, persistence and concurrency semantics, dependencies and verification requirements. Half-open intervals permit adjacent bookings. Thirty-minute slots within the existing display hours keep the interface small; local wall time avoids introducing a time-zone model for this single-context example. The lack of identity and cancellation keeps this slice focused; it makes the application unsuitable for real facilities.
+
+SQLite was selected to persist state and serialize conflict checks and writes using an immediate transaction, including across processes using the same database. The contract depends on a shared database and SQLite-compatible filesystem locking. A failure or busy database does not confirm a reservation. No claim is made for independent databases or distributed deployments.
+
+## Discovery experiment
+
+At the start of this conversation the agent had an empty workspace and no founding conversation, and initially reported no application. After the human supplied the repository and directed discovery, it cloned main, followed root and application AGENTS.md references, reviewed PR #8, the browsing evidence, and the semantic review experiment plan. It identified the static data, existing acceptance scope, open interval and storage decisions, and the historical phone preview access failure before implementation. This is a partial fresh-session observation, not a controlled independent-agent experiment: the human supplied the repository, location and PR, the agent received subsequent decisions, and discovery was not evaluated by an independent observer. No automated synchronization was tested. The human stated PR #9 was intentionally closed because the empty workspace was a Codex mobile limitation; it is not an accepted framework requirement.
+
+The accepted browsing evidence concerns the earlier static application. The room directory remains recognizable, but real reservation-backed state changes availability semantics and requires new interactive review. The prior static preview cannot exercise this backend. The semantic review experiment plan on main is a plan, not evidence that its proposed comparisons were completed.
+
+## Verification and human review
+
+Run the automated checks in the application entry point. They cover persistence across restart, invalid intervals, adjacent bookings and conflicting simultaneous requests through separate server processes sharing a database. A browser check should cover the interaction and responsive layout. Human access and acceptance remain pending; a running preview and agent checks do not establish either. Use only synthetic data in an isolated database and record the revision, access and actual review separately. A temporary Cloud preview can stop and its database may be lost; it is not production hosting.
+
+On December 12, 2026, `npm test` passed under Node 24.22.3, including two server processes sharing an isolated SQLite database, restart persistence, conflicting and adjacent intervals, and invalid input. A headless Chromium check at 375 × 812 rendered three rooms without horizontal overflow, created a reservation, and displayed the expected conflict on a second attempt, with no page errors. These observations apply to the application files in this change; they do not establish accessibility conformance, human access or acceptance. The agent cleared its synthetic browser-check reservation from the isolated preview database afterward.
