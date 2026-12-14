@@ -26,6 +26,7 @@ Start with a manual agent review of existing changes. If this does not expose en
 - [Acceptance](../../capabilities/acceptance.md)
 - [Authorization and Delegation](../../capabilities/authorization-delegation.md)
 - PR #1 and the framework PRs
+- [Review of PRs #15 and #16](../semantic-review-pr15-pr16.md)
 
 ## Open questions
 
