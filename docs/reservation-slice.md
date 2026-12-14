@@ -8,6 +8,12 @@ Half-open intervals permit adjacent bookings. Thirty-minute slots within existin
 
 Reconsider these choices if users span time zones, require finer slots or hours outside the displayed window, need identity or cancellation, or deploy across independent databases or filesystems without compatible locking. These are future triggers, not historical decision criteria. No other storage or time-model alternatives were recorded as considered; their historical evaluation is unknown.
 
+## Duration reconciliation
+
+The maintainer selected option 1 from [PR #17](https://github.com/JasonMore/intent-kit/pull/17): quarter-hour endpoints with a 30-minute minimum and an interface that prevents invalid durations. This supersedes the original 30-minute grid and PR #15's proposed 15-minute reservations, while retaining PR #16's minimum. Quarter-hour precision permits offset starts and 45-minute durations; the minimum excludes shorter bookings. PR #17 records the alternatives and conflict. The server must enforce the minimum independently of the interface. Revisit the minimum if shorter bookings become a requirement.
+
+PR #10's historical verification and acceptance remain evidence for that revision and scope. PRs #15 and #16 were verified independently; their checks do not verify this integration. The PR #17 local merge failed the 15-minute test and is not evidence of the reconciled implementation. New integrated automated and human verification are required.
+
 ## Discovery experiment
 
 In a fresh session without the founding conversation, the agent initially found an empty workspace and reported no application. After the maintainer supplied the repository, location and PR #8, it followed root and application instructions and reviewed the browsing evidence and semantic-review plan. It identified static data, prior acceptance scope, open time and storage decisions, and the earlier phone preview access failure before implementation. This was not a controlled independent-agent experiment: the maintainer supplied discovery targets and later decisions; no independent observer evaluated discovery. Automated synchronization was not tested. The maintainer said PR #9 was closed because the empty workspace was a Codex mobile limitation, not an accepted framework requirement. The semantic-review plan is not evidence that its comparisons were completed.
