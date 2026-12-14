@@ -2,7 +2,7 @@
 
 This reference application is separate from the Intent Kit framework. Start with the [repository protocol](../../AGENTS.md), [bootstrap](../../docs/bootstrap.md), and [experiments](../../docs/experiments.md). The [browsing](../../docs/room-browsing-experiment.md) and [reservation](../../docs/reservation-slice.md) records preserve historical evidence.
 
-See the [decision index](decisions.md) for rationale, provenance and superseded choices.
+See the [decision records](.intent-kit/decisions/) for rationale, provenance and superseded choices.
 
 ## Intent and decisions
 

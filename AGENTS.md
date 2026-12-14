@@ -10,7 +10,7 @@ Read [README.md](README.md), [the manifesto](docs/manifesto.md), and [the experi
 
 [Bootstrap decisions and first development task](docs/bootstrap.md) establish the current operational direction. [Genesis](docs/genesis.md) records the historical rationale and initial human verification.
 
-Consult the [framework decision index](docs/decisions.md) for established choices and open decisions. For substantive changes, update the applicable decision record or index in the same PR, or explicitly state that no consequential decision changed. Preserve links to superseded decisions and their evidence. Each system may choose its own discoverable representation; a centralized index is the initial choice for Intent Kit itself.
+Discover framework understanding in [.intent-kit/](.intent-kit/), including [decisions](.intent-kit/decisions/). Update applicable decision records in the same substantive PR or explicitly state that no consequential decision changed. Preserve superseded decisions and evidence. Follow [record layout and naming](.intent-kit/decisions/dec-029-record-layout-and-naming.md). Other systems may choose their own discoverable representation.
 
 Use AGENTS.md as an entry point to system understanding. It can contain understanding directly and reference other artifacts. Follow relevant references and local agent instructions; identify their scope. Support centralized, colocated, federated and mixed storage, including references across repository boundaries. Markdown and YAML are both valid; no fixed format or directory layout is required.
 
@@ -38,7 +38,7 @@ For a change, discover relevant understanding, refine intent as needed, implemen
 
 ## Verification preparation
 
-When a required verifier cannot otherwise evaluate an implementation, follow [Prepare for Verification](capabilities/prepare-verification.md). Make the applicable revision accessible in a suitable environment, record preparation separately from verification, and report any blocked verification without invalidating independent results.
+When a required verifier cannot otherwise evaluate an implementation, follow [Prepare for Verification](.intent-kit/capabilities/cap-001-prepare-verification.md). Make the applicable revision accessible in a suitable environment, record preparation separately from verification, and report any blocked verification without invalidating independent results.
 
 ## Change review
 
@@ -46,13 +46,13 @@ For substantive changes, summarize the intent, affected capabilities, decisions 
 
 Use a PR for substantive development work. PR reviews, verbal acceptance and chat messages can supply human verification evidence. Record the subject, revision, scope, result and provenance to the extent available. Distinguish verification from authorization. Agent self-approval is a future capability, not a current permission to merge or bypass review.
 
-For acceptance, follow [Acceptance](capabilities/acceptance.md). A human-maintainer-initiated merge is sufficient acceptance for Intent Kit; no separate approval comment is required. Do not infer human initiation from account identity alone or treat acceptance as proof that all verification passed.
+For acceptance, follow [Acceptance](.intent-kit/capabilities/cap-002-acceptance.md). A human-maintainer-initiated merge is sufficient acceptance for Intent Kit; no separate approval comment is required. Do not infer human initiation from account identity alone or treat acceptance as proof that all verification passed.
 
-For delegated engineering actions, follow [Authorization and Delegation](capabilities/authorization-delegation.md). A human may explicitly accept a PR and authorize an agent to merge the applicable revision. Record that authorization in the PR before execution, respect applicable checks and permissions, and record the actual result afterward. Distinguish the human decision from agent execution; do not infer merge authorization from acceptance alone.
+For delegated engineering actions, follow [Authorization and Delegation](.intent-kit/capabilities/cap-003-authorization-delegation.md). A human may explicitly accept a PR and authorize an agent to merge the applicable revision. Record that authorization in the PR before execution, respect applicable checks and permissions, and record the actual result afterward. Distinguish the human decision from agent execution; do not infer merge authorization from acceptance alone.
 
 ## Proactive proposals
 
-Follow [Propose Changes](capabilities/propose-changes.md). When suggesting an actionable change to Intent Kit, create an independent draft PR, check for overlapping proposals, and share its link. A suggestion is not acceptance or merge authorization. Keep proposals separate from accepted understanding and do not introduce speculative implementation.
+Follow [Propose Changes](.intent-kit/capabilities/cap-004-propose-changes.md). When suggesting an actionable change to Intent Kit, create an independent draft PR, check for overlapping proposals, and share its link. A suggestion is not acceptance or merge authorization. Keep proposals separate from accepted understanding and do not introduce speculative implementation.
 
 ## Current limitations
 

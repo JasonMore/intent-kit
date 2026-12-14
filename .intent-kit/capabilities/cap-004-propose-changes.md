@@ -23,8 +23,8 @@ The maintainer can choose to refine, defer, close, or accept a proposal. Do not 
 
 ## Relationships
 
-- [Acceptance](acceptance.md): acceptance is distinct from proposing a change.
-- [Authorization and Delegation](authorization-delegation.md): permission to create draft proposals does not grant merge or execution authority.
+- [Acceptance](cap-002-acceptance.md): acceptance is distinct from proposing a change.
+- [Authorization and Delegation](cap-003-authorization-delegation.md): permission to create draft proposals does not grant merge or execution authority.
 - Synchronization: proposals may need reconciliation as the accepted baseline evolves.
 
 ## Verification
