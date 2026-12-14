@@ -1,6 +1,6 @@
-# Decisions as first-class records
+# dec-028 — Decisions as first-class records
 
-Decision date: 2026-12-14. Status: maintainer direction; repository review pending.
+Decision date: 2026-12-14. Status: maintainer direction; repository record merged in PR #24.
 
 Capture consequential decisions as part of Intent Kit's own development when they are made, not only through retrospective summaries. Make them independently discoverable and referenceable; keep navigation separate from substantive content. Reuse existing canonical records where appropriate rather than duplicating rationale.
 

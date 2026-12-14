@@ -1,6 +1,6 @@
-# Decision supersession
+# dec-024 — Decision supersession
 
-Decision date: 2026-12-14. Status: maintainer direction; repository review pending.
+Decision date: 2026-12-14. Status: maintainer direction; repository record merged in PR #24.
 
 When a consequential choice changes, record a new decision that explicitly supersedes the prior decision. Preserve the prior choice, rationale, applicability and evidence. The new choice governs its stated scope; the prior record remains discoverable. Do not silently rewrite history.
 
