@@ -30,6 +30,14 @@ Framework decision index. The [application decision index](../examples/room-rese
 | F22 — Terse, precise, information-dense communication | Maintainer observed excessive verbosity; reference rather than repeat, retain necessary evidence; no fixed word limits. | [PR #12](https://github.com/JasonMore/intent-kit/pull/12) |
 | F23 — Discoverable decision index, updated with substantive changes | Scattered records frustrated discovery; initial centralized Markdown index for this framework only. Update applicable record or state no consequential decision changed. | [PR #20](https://github.com/JasonMore/intent-kit/pull/20), [protocol](../AGENTS.md) |
 
+## Decisions from 2026-12-14
+
+- [Decision supersession](decisions/decision-supersession.md)
+- [Engineering direction and enablement](decisions/engineering-direction-and-enablement.md)
+- [Comprehension through relationships](decisions/comprehension-through-relationships.md)
+- [Passive sidecar adoption](decisions/passive-sidecar-adoption.md)
+- [Decisions as first-class records](decisions/decision-records-as-primitives.md)
+
 ## Accepted experiment directions (not implementation policy)
 
 | Direction | Rationale / evidence |
