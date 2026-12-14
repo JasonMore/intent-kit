@@ -19,6 +19,11 @@ test('reservations persist, validate intervals, and serialize conflicts across s
   const a = await start(), b = await start();
   assert.equal((await fetch(a)).status, 200);
   const slot = { room: 'study', date: '2030-05-10', start: 600, end: 660 };
+  const short = await post(a, { ...slot, room: 'commons', start: 555, end: 570 });
+  assert.equal(short.status, 400);
+  assert.match((await short.json()).error, /at least 30 minutes/);
+  assert.equal((await post(a, { ...slot, room: 'commons', start: 555, end: 600 })).status, 201);
+  assert.equal((await post(a, { ...slot, room: 'commons', start: 600, end: 630 })).status, 201);
   const responses = await Promise.all([post(a, slot), post(b, slot)]);
   assert.deepEqual(responses.map(r => r.status).sort(), [201, 409]);
   assert.equal((await post(a, { ...slot, start: 660, end: 690 })).status, 201);
@@ -30,7 +35,7 @@ test('reservations persist, validate intervals, and serialize conflicts across s
   await Promise.all(processes.splice(0).map(child => new Promise(resolve => { child.once('exit', resolve); child.kill(); })));
   const restarted = await start();
   const saved = await (await fetch(restarted + '/api/reservations?date=2030-05-10')).json();
-  assert.equal(saved.length, 3);
+  assert.equal(saved.length, 5);
   assert.equal((await post(restarted, slot)).status, 409);
 });
 after(async () => { await Promise.all(processes.map(child => new Promise(resolve => { child.once('exit', resolve); child.kill(); }))); rmSync(dir, { recursive: true, force: true }); });

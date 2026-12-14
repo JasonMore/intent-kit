@@ -36,8 +36,16 @@ async function render() {
       card.innerHTML = `<div class="room-number">0${index + 1} <span> / SPACE</span></div><div class="room-main"><div class="room-title"><div><h3>${room.name}</h3><p>${room.detail}</p></div><span class="capacity">UP TO ${room.capacity} PEOPLE</span></div><div class="features">${room.features}</div><div class="timeline" aria-hidden="true">${segments.map(s => `<span class="${s.occupied ? 'busy' : 'available'}" style="flex:${s.end - s.start}"></span>`).join('')}</div><div class="time-labels"><span>9 AM</span><span>11 AM</span><span>1 PM</span><span>3 PM</span><span>5 PM</span></div><p class="periods"></p></div>`;
       card.querySelector('.periods').innerHTML = segments.map(s => `<span><b>${s.occupied ? 'Occupied' : 'Available'}</b> ${formatTime(s.start)}–${formatTime(s.end)}</span>`).join('');
       const form = document.createElement('form'); form.className = 'reserve-form';
-      const options = Array.from({length: 17}, (_, i) => { const n = 540 + i * 30; return `<option value="${n}">${formatTime(n)}</option>`; }).join('');
-      form.innerHTML = `<label>Start <select name="start">${options}</select></label><label>End <select name="end">${options}</select></label><button type="submit">Reserve ${room.name}</button>`;
+      const startOptions = Array.from({length: 31}, (_, i) => { const n = 540 + i * 15; return `<option value="${n}">${formatTime(n)}</option>`; }).join('');
+      form.innerHTML = `<label>Start <select name="start">${startOptions}</select></label><label>End <select name="end"></select></label><button type="submit">Reserve ${room.name}</button>`;
+      function updateEnds() {
+        const start = Number(form.elements.start.value);
+        const previous = Number(form.elements.end.value);
+        form.elements.end.innerHTML = Array.from({length: (1020 - start - 30) / 15 + 1}, (_, i) => { const n = start + 30 + i * 15; return `<option value="${n}">${formatTime(n)}</option>`; }).join('');
+        if (previous >= start + 30 && previous <= 1020 && previous % 15 === 0) form.elements.end.value = String(previous);
+      }
+      form.elements.start.addEventListener('change', updateEnds);
+      updateEnds();
       form.elements.end.value = '600';
       form.addEventListener('submit', async event => {
         event.preventDefault(); const selectedDate = date.value; const button = form.querySelector('button'); button.disabled = true;
