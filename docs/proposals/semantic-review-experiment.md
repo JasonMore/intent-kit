@@ -1,6 +1,6 @@
 # Proposal: Semantic review and synchronization experiment
 
-Status: proposed; not an established requirement.
+Status: experiment plan. See the [manual experiment record](../semantic-review-experiment.md) for the execution and its limits.
 
 ## Intent
 
@@ -34,4 +34,4 @@ What information does an agent need to detect meaningful drift? When do explicit
 
 ## Verification
 
-Review this experiment plan for usefulness. No experiment, semantic merge engine, dependency graph or automated drift detection is implemented or claimed here.
+Review this experiment plan for usefulness. No semantic merge engine, dependency graph or automated drift detection is implemented or claimed here.
