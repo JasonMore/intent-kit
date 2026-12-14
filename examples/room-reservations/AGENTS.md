@@ -4,7 +4,7 @@ This reference application is separate from the Intent Kit framework. Start with
 
 ## Intent and decisions
 
-People browse rooms and reserve available periods. Confirmed reservations for the same room must not overlap. The three rooms and their attributes are synthetic; availability reflects stored reservations. The selected date initially uses the viewer's local date. Any valid date, including a past date, is allowed. The schedule is 9 AM–5 PM in 30-minute increments. Times are shared local wall-clock values without time-zone conversion, assuming one local context.
+People browse rooms and reserve available periods. Confirmed reservations for the same room must not overlap. The three rooms and their attributes are synthetic; availability reflects stored reservations. The selected date initially uses the viewer's local date. Any valid date, including a past date, is allowed. The schedule is 9 AM–5 PM in 15-minute increments, allowing 15-minute reservations for greater scheduling flexibility. Times are shared local wall-clock values without time-zone conversion, assuming one local context.
 
 Intervals are half-open: adjacent reservations may share an endpoint. Start must precede end. Successful reservations are immediately confirmed; no identity or personal information is collected. Cancellation, modification, authentication, external calendars and distributed deployment are out of scope. The browser reports validation and conflict errors and refreshes availability after a conflict; other browsers may remain stale until refreshed. Do not use real facility or sensitive data.
 
