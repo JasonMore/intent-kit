@@ -21,7 +21,8 @@ const server = http.createServer(async (req, res) => {
     try {
       for await (const chunk of req) { body += chunk; if (body.length > 4096) return json(res, 413, { error: 'Request too large.' }); }
       const data = JSON.parse(body);
-      if (!data || !rooms.includes(data.room) || !validDate(data.date) || !Number.isInteger(data.start) || !Number.isInteger(data.end) || data.start < 540 || data.end > 1020 || data.start >= data.end || data.start % 30 || data.end % 30) return json(res, 400, { error: 'Choose a room, valid date and a time between 9 AM and 5 PM in 30-minute increments.' });
+      if (!data || !rooms.includes(data.room) || !validDate(data.date) || !Number.isInteger(data.start) || !Number.isInteger(data.end) || data.start < 540 || data.end > 1020 || data.start >= data.end || data.start % 15 || data.end % 15) return json(res, 400, { error: 'Choose a room, valid date and a time between 9 AM and 5 PM in 15-minute increments.' });
+      if (data.end - data.start < 30) return json(res, 400, { error: 'Reservations must last at least 30 minutes.' });
       db.exec('BEGIN IMMEDIATE');
       try {
         const conflict = db.prepare('SELECT 1 FROM reservations WHERE room = ? AND date = ? AND start < ? AND end > ? LIMIT 1').get(data.room, data.date, data.end, data.start);
