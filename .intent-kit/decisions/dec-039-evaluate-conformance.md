@@ -1,6 +1,6 @@
 # dec-039 — Evaluate conformance
 
-Decision date: 2026-12-14. Status: maintainer direction; repository review pending.
+Decision date: 2026-12-14. Status: accepted maintainer direction, 2026-12-14; implementation and verification tracked separately.
 
 Evaluate substantive framework changes against applicable established intent, decisions and contracts. Record observed compliance, confirmed deviations, uncertainty and material unevaluated obligations. Start with manual review; add automation only when useful. Evaluate the baseline as well as individual changes. Do not equate specification acceptance with demonstrated behavior.
 
