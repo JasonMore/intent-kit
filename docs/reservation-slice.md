@@ -14,6 +14,10 @@ The maintainer selected option 1 from [PR #17](https://github.com/JasonMore/inte
 
 PR #10's historical verification and acceptance remain evidence for that revision and scope. PRs #15 and #16 were verified independently; their checks do not verify this integration. The PR #17 local merge failed the 15-minute test and is not evidence of the reconciled implementation. New integrated automated and human verification are required.
 
+The server checks the minimum before acquiring the SQLite write lock. The form limits starts to 4:30 PM and rebuilds end choices at least 30 minutes after the selected start, retaining a previously selected end when valid. This prevents invalid duration selections without disabling conflict feedback; the server remains authoritative.
+
+On December 14, 2026, `npm test` passed on integrated application revision `804c5305bb6a0ada26c0e8c23c592c51d5a8f09c`: minimum rejection, 45-minute and adjacent offset bookings, persistence and concurrent conflicts. Headless Chromium at 375 × 812 checked valid end options for every start, booked and displayed a 45-minute interval, and observed no horizontal overflow or page errors. These checks do not establish accessibility conformance or human acceptance.
+
 ## Discovery experiment
 
 In a fresh session without the founding conversation, the agent initially found an empty workspace and reported no application. After the maintainer supplied the repository, location and PR #8, it followed root and application instructions and reviewed the browsing evidence and semantic-review plan. It identified static data, prior acceptance scope, open time and storage decisions, and the earlier phone preview access failure before implementation. This was not a controlled independent-agent experiment: the maintainer supplied discovery targets and later decisions; no independent observer evaluated discovery. Automated synchronization was not tested. The maintainer said PR #9 was closed because the empty workspace was a Codex mobile limitation, not an accepted framework requirement. The semantic-review plan is not evidence that its comparisons were completed.
