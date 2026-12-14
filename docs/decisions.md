@@ -20,6 +20,8 @@ This index makes consequential framework decisions discoverable. Linked records 
 | Preserve consequential decision rationale, alternatives, tradeoffs and revisit conditions | [PR #11](https://github.com/JasonMore/intent-kit/pull/11), [agent protocol](../AGENTS.md#working-rules) |
 | Keep understanding and communication terse; avoid duplication | [PR #12](https://github.com/JasonMore/intent-kit/pull/12), [agent protocol](../AGENTS.md#working-rules) |
 
+| Evaluate substantive framework changes against applicable manifesto principles and established decisions | [Evaluate Conformance](../capabilities/evaluate-conformance.md); decision-accumulation drift exposed the need for explicit conformance evidence. |
+
 ## Open decisions
 
 - Representation and identity of primitives; reference resolution across repositories.
