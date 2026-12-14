@@ -10,6 +10,8 @@ Read [README.md](README.md), [the manifesto](docs/manifesto.md), and [the experi
 
 [Bootstrap decisions and first development task](docs/bootstrap.md) establish the current operational direction. [Genesis](docs/genesis.md) records the historical rationale and initial human verification.
 
+Consult the [framework decision index](docs/decisions.md) for established choices and open decisions. For substantive changes, update the applicable decision record or index in the same PR, or explicitly state that no consequential decision changed. Preserve links to superseded decisions and their evidence. Each system may choose its own discoverable representation; a centralized index is the initial choice for Intent Kit itself.
+
 Use AGENTS.md as an entry point to system understanding. It can contain understanding directly and reference other artifacts. Follow relevant references and local agent instructions; identify their scope. Support centralized, colocated, federated and mixed storage, including references across repository boundaries. Markdown and YAML are both valid; no fixed format or directory layout is required.
 
 Discover implicit capabilities from existing artifacts as well as explicit declarations. Distinguish established intent from observed or inferred behavior. Make implicit knowledge explicit when useful. Report missing, ambiguous or inaccessible references rather than inventing their contents.
