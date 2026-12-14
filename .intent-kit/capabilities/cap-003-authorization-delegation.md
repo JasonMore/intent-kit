@@ -6,8 +6,8 @@ Enable an authorized actor to delegate an engineering action to another actor wh
 
 ## Relationships
 
-- [Acceptance](acceptance.md): records whether the reviewer accepts the subject under review.
-- [Prepare for Verification](prepare-verification.md): enables required verification before acceptance or execution.
+- [Acceptance](cap-002-acceptance.md): records whether the reviewer accepts the subject under review.
+- [Prepare for Verification](cap-001-prepare-verification.md): enables required verification before acceptance or execution.
 - Verification: establishes results within a defined scope.
 - Evidence: preserves the provenance of decisions, authorization and execution.
 
