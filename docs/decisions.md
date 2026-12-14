@@ -28,7 +28,6 @@ Framework decision index. The [application decision index](../examples/room-rese
 | F20 — Apply Intent Kit to itself; trust must rest on independent foundations | Reflexivity is not circular proof. Human judgment, observations, trusted execution or formal kernels remain necessary as appropriate. | [Genesis §6](genesis.md#6-reflexivity), [manifesto](manifesto.md) |
 | F21 — Preserve consequential rationale, alternatives, tradeoffs, assumptions and revisit conditions | PR #10 preserved choices better than alternatives; record only actual historical reasoning. No mandatory separate ADR. | [PR #11](https://github.com/JasonMore/intent-kit/pull/11), [PR #13](https://github.com/JasonMore/intent-kit/pull/13) |
 | F22 — Terse, precise, information-dense communication | Maintainer observed excessive verbosity; reference rather than repeat, retain necessary evidence; no fixed word limits. | [PR #12](https://github.com/JasonMore/intent-kit/pull/12) |
-| F23 — Discoverable decision index, updated with substantive changes | Scattered records frustrated discovery; initial centralized Markdown index for this framework only. Update applicable record or state no consequential decision changed. | [PR #20](https://github.com/JasonMore/intent-kit/pull/20), [protocol](../AGENTS.md) |
 
 ## Decisions from 2026-12-14
 
