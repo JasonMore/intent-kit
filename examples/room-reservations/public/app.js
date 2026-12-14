@@ -46,6 +46,7 @@ async function render() {
       }
       form.elements.start.addEventListener('change', updateEnds);
       updateEnds();
+      form.elements.end.value = '600';
       form.addEventListener('submit', async event => {
         event.preventDefault(); const selectedDate = date.value; const button = form.querySelector('button'); button.disabled = true;
         try {
