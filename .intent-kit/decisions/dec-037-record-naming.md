@@ -1,6 +1,6 @@
 # dec-037 — Record naming
 
-Status: established maintainer direction, 2026-12-14; extraction pending review.
+Status: established maintainer direction, 2026-12-14; extraction accepted in PR #26.
 
 Use lowercase three-letter prefixes (int, cap, dec, rel, con, imp, ver, evd), independent three-digit counters starting at 001 per type and system, and descriptive kebab-case filenames. Never reuse identifiers. Keep root intent.md unnumbered. Record dates separately; use references for causality.
 

@@ -1,6 +1,6 @@
 # dec-036 — Record layout
 
-Status: established maintainer direction, 2026-12-14; extraction pending review.
+Status: established maintainer direction, 2026-12-14; extraction accepted in PR #26.
 
 Use .intent-kit/ for Intent Kit's system representation, with independent primitive directories. Discover records directly; do not maintain duplicate decision tables or indexes. Other systems may choose their own representation.
 

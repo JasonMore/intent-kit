@@ -42,6 +42,8 @@ When a required verifier cannot otherwise evaluate an implementation, follow [Pr
 
 ## Change review
 
+For substantive framework changes, follow [Evaluate Conformance](.intent-kit/capabilities/cap-005-evaluate-conformance.md). Record applicable findings and material unevaluated obligations; preserve the distinction between acceptance and demonstrated compliance.
+
 For substantive changes, summarize the intent, affected capabilities, decisions added or changed, verification performed, evidence and remaining uncertainty. Check whether the system description needs synchronization. Human acceptance of a specific change is valid evidence; do not assume acceptance before it occurs.
 
 Use a PR for substantive development work. PR reviews, verbal acceptance and chat messages can supply human verification evidence. Record the subject, revision, scope, result and provenance to the extent available. Distinguish verification from authorization. Agent self-approval is a future capability, not a current permission to merge or bypass review.

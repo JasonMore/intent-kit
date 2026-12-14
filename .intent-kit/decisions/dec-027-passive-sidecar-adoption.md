@@ -8,6 +8,6 @@ Rationale: test the value of understanding alone without requiring other contrib
 
 Evaluate whether accumulated understanding supports comprehension and change-impact analysis as normal development continues. No source project, automation cadence, hosting arrangement or write-back policy is selected. Keep nonpublic project information in appropriately authorized storage.
 
-Refines F05, F06 and F17. Related: [experiments](../../docs/experiments.md), [Comprehension through relationships](../../docs/decisions/comprehension-through-relationships.md).
+Refines F05, F06 and F17. Related: [experiments](../../docs/experiments.md), [Comprehension through relationships](dec-026-comprehension-through-relationships.md).
 
 Provenance: maintainer instructions in the Intent Kit design conversation on 2026-12-14, summarized by the agent. Original chat is not independently accessible from the repository. This is not evidence of implementation or verification.
