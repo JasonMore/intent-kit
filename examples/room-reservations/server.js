@@ -24,6 +24,7 @@ const server = http.createServer(async (req, res) => {
       if (!data || !rooms.includes(data.room) || !validDate(data.date) || !Number.isInteger(data.start) || !Number.isInteger(data.end) || data.start < 540 || data.end > 1020 || data.start >= data.end || data.start % 30 || data.end % 30) return json(res, 400, { error: 'Choose a room, valid date and a time between 9 AM and 5 PM in 30-minute increments.' });
       db.exec('BEGIN IMMEDIATE');
       try {
+        if (data.end - data.start < 30) { db.exec('ROLLBACK'); return json(res, 400, { error: 'Reservations must last at least 30 minutes.' }); }
         const conflict = db.prepare('SELECT 1 FROM reservations WHERE room = ? AND date = ? AND start < ? AND end > ? LIMIT 1').get(data.room, data.date, data.end, data.start);
         if (conflict) { db.exec('ROLLBACK'); return json(res, 409, { error: 'That room is already reserved during this time.' }); }
         const result = db.prepare('INSERT INTO reservations (room, date, start, end) VALUES (?, ?, ?, ?)').run(data.room, data.date, data.start, data.end);

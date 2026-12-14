@@ -10,6 +10,10 @@ Intervals are half-open: adjacent reservations may share an endpoint. Start must
 
 Node 24+, its built-in SQLite module, a writable local database and a browser are dependencies. An immediate SQLite transaction serializes conflict checks and writes across processes sharing a database with SQLite-compatible filesystem locking. Independent databases, unsupported network filesystems and distributed deployments are outside this guarantee. A failed or busy database does not confirm a reservation. The database has no access control or automatic backup; use a protected, isolated environment. Reservations survive restarts while the database file survives.
 
+## Minimum duration
+
+Reservations must last at least 30 minutes. Enforce the minimum independently of the time-slot increment to preserve the rule if scheduling precision changes.
+
 ## Run and verify
 
 From this directory run `npm start` and visit http://localhost:3000. Set `PORT` to change the port or `RESERVATIONS_DB` to select a database; the default is `reservations.sqlite` here. Run `npm test` for HTTP, validation, interval conflict, persistence and concurrent cross-process checks. For human review, use isolated data; exercise browsing, reservation, conflict feedback and date changes on a narrow viewport. Record revision, access and result. Agent checks do not establish human access or acceptance.
