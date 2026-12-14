@@ -1,6 +1,6 @@
 # dec-038 — Capture at agreement
 
-Status: proposed operational refinement, not accepted policy.
+Status: established operational policy, accepted and merged in PR #26 on 2026-12-14; behavioral verification pending.
 
 When a human establishes a consequential decision in a conversation, persist an independently addressable record in the same interaction, before implementing the choice or moving to unrelated work. Do not wait for an implementation PR. A decision-only PR is sufficient. If persistence is unavailable or the human requests no repository changes, identify the uncaptured decision and blocker explicitly; do not claim persistence.
 
