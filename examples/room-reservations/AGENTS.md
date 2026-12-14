@@ -2,6 +2,8 @@
 
 This reference application is separate from the Intent Kit framework. Start with the [repository protocol](../../AGENTS.md), [bootstrap](../../docs/bootstrap.md), and [experiments](../../docs/experiments.md). The [browsing](../../docs/room-browsing-experiment.md) and [reservation](../../docs/reservation-slice.md) records preserve historical evidence.
 
+See the [decision index](decisions.md) for rationale, provenance and superseded choices.
+
 ## Intent and decisions
 
 People browse rooms and reserve available periods. Confirmed reservations for the same room must not overlap. The three rooms and their attributes are synthetic; availability reflects stored reservations. The selected date initially uses the viewer's local date. Any valid date, including a past date, is allowed. The schedule is 9 AM–5 PM; start and end times use 15-minute increments, and reservations last at least 30 minutes. The interface prevents selection of shorter durations. Times are shared local wall-clock values without time-zone conversion, assuming one local context.
