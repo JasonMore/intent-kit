@@ -12,6 +12,17 @@ The initial idea was a human-readable higher-level language that AI could interp
 
 The motivation was not to eliminate engineering judgment. It was to retain human understanding and control as the cost of generating implementation falls.
 
+*The abstraction analogy, not a prescribed compilation pipeline:*
+
+```mermaid
+flowchart TD
+    H["Human intent and judgment"] --> U["Higher-level system understanding"]
+    U --> A["AI-assisted implementation"]
+    A --> C["Conventional software"]
+    C --> O["Observed behavior"]
+    O -->|"Evidence and feedback"| U
+```
+
 ## Influences and alternatives
 
 The discussion surveyed several approaches. These are inspirations and avenues for investigation, not selected dependencies or claims that their current implementations meet Intent Kit's needs.
@@ -38,11 +49,39 @@ Simple requests often need little more than natural-language intent. More diffic
 
 The analogy to gradual typing is important: a system can be useful before it is fully typed, and modeled and unmodeled portions can coexist.
 
+*Precision and verification can evolve independently; these are examples, not mandatory stages.*
+
+```mermaid
+flowchart TD
+    I["Natural-language intent"] --> T["Types and constraints"]
+    T --> F["Formal contracts where useful"]
+    H["Human observation"] --> R["Repeatable behavioral checks"]
+    R --> P["Formal verification where useful"]
+    I -.->|"Evaluate applicable behavior"| H
+    T -.-> R
+    F -.-> P
+```
+
 ### 2. A system representation, not just a compiler
 
 The discussion moved from a one-way compiler toward a persistent representation of capabilities, relationships, decisions and evidence. Compilation is one consumer of that representation. Extraction, synchronization, exploration and verification are others.
 
 Jason emphasized that the important unit is the behavior of the product, which may span frontend and backend implementations, multiple repositories, services and external dependencies. High-level intent can be shared while detailed declarations remain near their implementation. A federated representation was proposed, but its storage and reference mechanics remain open.
+
+*One possible composition across implementation boundaries:*
+
+```mermaid
+flowchart TD
+    I["Shared product intent"] --> C["Product capability"]
+    C --> D["Decisions and contracts"]
+    C --> R["Relationships"]
+    R --> F["Frontend repository"]
+    R --> B["Backend repository"]
+    R --> X["External service"]
+    F --> E["Scoped evidence"]
+    B --> E
+    X -.->|"Observed behavior or assumptions"| E
+```
 
 ### 3. Verification is independent and proportional
 
@@ -51,6 +90,20 @@ The appropriate verification depends on the behavior and the scope of the change
 Jason identified the foundational case: a human says that the implementation looks good. A legacy system may have no other verification. This is a valid starting point. Add repeatable or automated verification when it becomes useful, rather than requiring a testing infrastructure before adopting Intent Kit.
 
 Verification is itself a capability. Its implementation may evolve without changing what it is intended to establish. Different mechanisms provide different guarantees; they are not interchangeable merely because they return a pass result.
+
+```mermaid
+flowchart TD
+    V["Verification capability"] --> H["Human review"]
+    V --> T["Tests and browser automation"]
+    V --> M["Executable behavioral model"]
+    V --> P["Formal proof"]
+    H --> E["Evidence with scope and revision"]
+    T --> E
+    M --> E
+    P --> E
+```
+
+*Providers may compose; each contributes only the assurance it establishes.*
 
 ### 4. Decisions and evidence accumulate
 
@@ -64,11 +117,33 @@ Changes outside a modeled portion of a system can invalidate implicit assumption
 
 Concurrent changes may conflict in intent even if Git detects no textual conflict. Reconcile intended behavior before reconciling implementation where possible. A semantic three-way merge and scope-aware verification were proposed as future capabilities. They must expose uncertainty rather than claim complete detection of implicit coupling.
 
+```mermaid
+flowchart TD
+    U["Persistent understanding"] -->|"Implement or refine"| C["Code and dependencies"]
+    C -->|"Extract observations"| U
+    U --> V["Compare intent and observed behavior"]
+    C --> V
+    V --> D{"Possible drift?"}
+    D -->|"Yes or uncertain"| R["Investigate and reconcile"]
+    R --> U
+    D -->|"No detected drift"| E["Record scoped evidence"]
+```
+
 ### 6. Reflexivity
 
 Jason recognized that verification, compilation and synchronization are themselves capabilities and that Intent Kit should be able to describe and validate its own development.
 
 The project can therefore begin with its own Markdown documents and human review. Each new engineering capability can become another opportunity to apply the model. Self-description does not remove the need for independent evidence, explicit assumptions and a trusted foundation.
+
+```mermaid
+flowchart TD
+    I["Intent Kit describes its own capabilities"] --> W["Apply them during development"]
+    W --> V["Evaluate actual practices"]
+    V --> E["Observations and evidence"]
+    E --> R["Refine understanding or implementation"]
+    R --> I
+    T["Independent observations and trusted assumptions"] --> V
+```
 
 ### 7. Start small and test against real architectures
 
