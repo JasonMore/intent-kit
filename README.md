@@ -17,6 +17,9 @@ A framework for describing, implementing, verifying, and evolving software syste
 
 Primitives compose. Each can start as natural language and gain precision independently. Verification, compilation, and synchronization are themselves capabilities.
 
+<img width="1269" height="1525" alt="image" src="https://github.com/user-attachments/assets/a62aec28-9321-4fc3-a572-c3d57aef6592" />
+
+
 ## Example: Room reservations
 
 Start with intent:
