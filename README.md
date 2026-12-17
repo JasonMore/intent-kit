@@ -24,47 +24,6 @@ Primitives compose. Each can start as natural language and gain precision indepe
 
 Intent Kit describes persistent system understanding. Other tools can provide interaction, storage, execution and verification. The following is a conceptual map, not a required stack or an implemented integration.
 
-```mermaid
-flowchart TD
-    H["Human engineering direction<br/>Goals, decisions, priorities and authority"]
-    subgraph UI["Collaboration and interaction"]
-        direction LR
-        C["Chopin"]
-        S["Superego"]
-        HV["Hive"]
-    end
-    subgraph IK["Intent Kit — persistent system understanding"]
-        direction TB
-        P["Intent · Capabilities · Decisions · Relationships<br/>Contracts · Implementation · Verification · Evidence"]
-        subgraph STORE["Potential representation and persistence"]
-            direction LR
-            L["LLP"]
-            R["Reforge"]
-        end
-        P --- STORE
-    end
-    T["Takeoff<br/>Agent orchestration and execution"]
-    subgraph WORK["Implementation and verification"]
-        direction LR
-        CODE["Source code"]
-        O["TanStack Oracles"]
-        PD["PDD Kit / Verus"]
-        PW["Playwright"]
-    end
-    H <--> UI
-    UI <--> IK
-    IK <--> T
-    T <--> WORK
-    click C href "https://githubnext.com/projects/chopin/"
-    click S href "https://superego.githubnext.com/"
-    click HV href "https://hive.githubnext.com/"
-    click L href "https://github.com/ccheever/llp"
-    click R href "https://reforge.build/"
-    click O href "https://tanstack.com/oracles"
-    click PD href "https://githubnext.com/projects/pdd-kit/"
-    click PW href "https://playwright.dev/"
-```
-
 | Project | What it does | Potential relationship to Intent Kit |
 | --- | --- | --- |
 | [Chopin](https://githubnext.com/projects/chopin/) | Collaborative planning and decision-making with humans and agents. | Capture intent and decisions during collaboration. |
