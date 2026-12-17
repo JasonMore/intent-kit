@@ -20,6 +20,67 @@ Primitives compose. Each can start as natural language and gain precision indepe
 <img width="1269" height="1525" alt="image" src="https://github.com/user-attachments/assets/a62aec28-9321-4fc3-a572-c3d57aef6592" />
 
 
+## Ecosystem
+
+Intent Kit describes persistent system understanding. Other tools can provide interaction, storage, execution and verification. The following is a conceptual map, not a required stack or an implemented integration.
+
+```mermaid
+flowchart TD
+    H["Human engineering direction<br/>Goals, decisions, priorities and authority"]
+    subgraph UI["Collaboration and interaction"]
+        direction LR
+        C["Chopin"]
+        S["Superego"]
+        HV["Hive"]
+    end
+    subgraph IK["Intent Kit — persistent system understanding"]
+        direction TB
+        P["Intent · Capabilities · Decisions · Relationships<br/>Contracts · Implementation · Verification · Evidence"]
+        subgraph STORE["Potential representation and persistence"]
+            direction LR
+            L["LLP"]
+            R["Reforge"]
+        end
+        P --- STORE
+    end
+    T["Takeoff<br/>Agent orchestration and execution"]
+    subgraph WORK["Implementation and verification"]
+        direction LR
+        CODE["Source code"]
+        O["TanStack Oracles"]
+        PD["PDD Kit / Verus"]
+        PW["Playwright"]
+    end
+    H <--> UI
+    UI <--> IK
+    IK <--> T
+    T <--> WORK
+    click C href "https://githubnext.com/projects/chopin/"
+    click S href "https://superego.githubnext.com/"
+    click HV href "https://hive.githubnext.com/"
+    click L href "https://github.com/ccheever/llp"
+    click R href "https://reforge.build/"
+    click O href "https://tanstack.com/oracles"
+    click PD href "https://githubnext.com/projects/pdd-kit/"
+    click PW href "https://playwright.dev/"
+```
+
+| Project | What it does | Potential relationship to Intent Kit |
+| --- | --- | --- |
+| [Chopin](https://githubnext.com/projects/chopin/) | Collaborative planning and decision-making with humans and agents. | Capture intent and decisions during collaboration. |
+| [Superego](https://superego.githubnext.com/) | Desktop interface for coordinating coding agents and reviewing work. | Present understanding and support human direction and delegation. |
+| [Hive](https://hive.githubnext.com/) | Workspace for projects, agent sessions and decisions requiring attention. | Present views of ongoing work and its relationships to intent. |
+| [Intent Kit](https://github.com/JasonMore/intent-kit) | Framework for persistent, evolving system understanding. | Compose the eight primitives independently of particular tools. |
+| [Linked Literate Programming (LLP)](https://github.com/ccheever/llp) | Linked design documents and reference discovery for agents. | Potential representation and navigation mechanism. |
+| [Reforge](https://reforge.build/) | Experimental software forge and project collaboration environment. | Potential persistence and collaboration mechanism; exact mapping remains open. |
+| Takeoff | Agent orchestration and execution. | Potential execution environment; no integration selected. |
+| Source code | Executable realization of system behavior. | Implementation artifacts linked to intent and verification. |
+| [TanStack Oracles](https://tanstack.com/oracles) | Compares implementation behavior against an independent executable model. | Behavioral verification provider. |
+| [PDD Kit](https://githubnext.com/projects/pdd-kit/) / [Verus](https://github.com/verus-lang/verus) | Proof-driven development and formal verification for Rust. | Formal verification provider for suitable properties. |
+| [Playwright](https://playwright.dev/) | Browser automation and interaction testing. | Empirical verification provider. |
+
+The table provides direct links where public project references are available. Mermaid node links depend on renderer support.
+
 ## Example: Room reservations
 
 Start with intent:
