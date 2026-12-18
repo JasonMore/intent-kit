@@ -4,6 +4,10 @@ A framework for describing, implementing, verifying, and evolving software syste
 
 ## Primitives
 
+
+<img width="1558" height="961" alt="image" src="https://github.com/user-attachments/assets/34591c81-8a5a-46ea-8e9b-e952fcba8d4d" />
+
+
 | Primitive | Purpose |
 | --- | --- |
 | Intent | What we want to accomplish. |
